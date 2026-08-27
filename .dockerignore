@@ -1,0 +1,10 @@
+.git
+.gitignore
+.tools
+tmp
+storage/logs/*.log
+teste_titan.docx
+teste_titan.pdf
+TesteTitanWireFrame.pdf
+model_teste_titan.pdf
+
